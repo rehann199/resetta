@@ -14,6 +14,8 @@ Flutter · Dart · Riverpod · go_router · Hive · Firebase
 ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Local first](https://img.shields.io/badge/Local--first-Hive-568F73)
+![Downloads](https://img.shields.io/badge/Google%20Play-5K%2B%20downloads-3DDC84?logo=googleplay&logoColor=white)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -44,6 +46,15 @@ Resetta is built like a small state machine that people can read at a glance. An
 <p align="center">
   <img src="assets/diagrams/state-flow.svg" alt="Flow from a 12-question baseline and 3 daily questions, through normalisation and smoothing, to a weighted score, one of four named states, and the Burnout Mode and Recovery Mode views" width="900" />
 </p>
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Google Play downloads** | **5K+** (the count shown on the Play listing) |
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Resetta](https://futurewatch.co/contact?type=product&ref=resetta) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
